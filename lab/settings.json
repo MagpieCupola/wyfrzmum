@@ -1,0 +1,6 @@
+{
+  "palette": {"hue_deg": 300, "tolerance_deg": 12, "min_sat": 0.55, "min_value": 0.45, "min_pixels": 8, "max_pixels": 256},
+  "model": {"classes": 1, "part_class": 0, "confidence": 0.65, "nms_iou": 0.45},
+  "agreement_iou": 0.3,
+  "policy": {"slow_radius": 22, "min_gain": 0.28, "release_px": 12, "snap_radius": 7, "snap_cap": 1.5, "snap_dead_px": 0.75, "trigger_fraction": 0.65, "dwell_ms": 48, "max_gap_ms": 100}
+}
